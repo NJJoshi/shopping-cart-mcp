@@ -4,7 +4,7 @@
       "command": "java",
       "args": [
         "-jar",
-        "/Users/niravjoshi/Repository/git/shopping-cart-mcp/target/shopping-cart-server.jar"
+        "D:\\NJ\\Repository\\shopping-cart-mcp\\target\\shopping-cart-server.jar"
       ]
     }
   }
