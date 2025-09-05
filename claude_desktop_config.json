@@ -4,7 +4,7 @@
       "command": "java",
       "args": [
         "-jar",
-        "/Users/javatechie/Downloads/shopping-cart-mcp/target/shopping-cart-server.jar"
+        "/Users/niravjoshi/Repository/git/shopping-cart-mcp/target/shopping-cart-server.jar"
       ]
     }
   }
